@@ -53,7 +53,20 @@ The test program should show valid scores being added, invalid scores being reje
 Replace the placeholder below with the complete output from `php question1-encapsulation/index.php`:
 
 ```text
-[Paste the actual Question 1 output here]
+Name: Amoak Aaron
+Valid DCIT 201 score added: true
+Valid MATH 101 score added: true
+Score above 100 rejected: false
+Duplicate course rejected: false
+Bad course code rejected: false
+Course count: 2
+Average: 78.00
+DCIT 201 grade: A
+MATH 101 grade: B
+Unknown course grade: N/A
+Empty name rejected: Name cannot be empty.
+Private scores access rejected: Cannot access private property StudentRecord::$scores
+Readonly student ID change rejected: Cannot modify readonly property StudentRecord::$studentId
 ```
 
 ### Question 1 README answer
@@ -86,7 +99,16 @@ The exact wording can vary by PHP version. Do not leave the invalid override in 
 ### Expected Question 2 output
 
 ```text
-[Paste the actual Question 2 output here]
+Jasmine Rice 5kg (FD-001) - GHS 120.00 - Expires: 2025-12-31
+Milk 1L (FD-002) - GHS 18.50 - Expires: 2027-01-15
+Wireless Headphones (EL-001) - GHS 450.00 - Warranty: 12 months
+Campus Smartphone (PH-001) - GHS 2500.00 - Warranty: 24 months - Storage: 128 GB
+Expired food: true
+Fresh food expired: false
+Discounted phone: Campus Smartphone (PH-001) - GHS 2250.00 - Warranty: 24 months - Storage: 128 GB
+SmartPhone is Product: true
+SmartPhone parent: ElectronicItem
+SmartPhone SKU through getter: PH-001
 ```
 
 ### Question 2 README answer
@@ -113,7 +135,12 @@ To support a gift voucher, add a new class that implements `PaymentMethod` and d
 ### Expected Question 3 output
 
 ```text
-[Paste the actual Question 3 output here]
+Mobile Money (MTN, 024****567): Amount GHS 200.00, Fee GHS 2.00, Total GHS 202.00
+Card (****1111): Amount GHS 200.00, Fee GHS 5.00, Total GHS 205.00
+Cash: Amount GHS 200.00, Fee GHS 0.00, Total GHS 200.00
+Bank Transfer (GCB Bank): Amount GHS 200.00, Fee GHS 3.50, Total GHS 203.50
+Total fees: GHS 10.50
+Invalid mobile money rejected: Phone number must be 10 digits starting with 0.
 ```
 
 ### Question 3 README answer
@@ -147,7 +174,26 @@ The final submission should commit the generated files in the `output` folder as
 ### Expected Question 4 output
 
 ```text
-[Paste the actual Question 4 output here]
+CSV EXPORT
+Student,DCIT 201,MATH 101
+Amoak Aaron,82,74
+Ama Mensah,91,88
+Kojo Addo,67,79
+Records: 3
+Generated on 2026-12-26
+MARKDOWN EXPORT
+# Lab Scores
+
+| Student | DCIT 201 | MATH 101 |
+| --- | --- | --- |
+| Amoak Aaron | 82 | 74 |
+| Ama Mensah | 91 | 88 |
+| Kojo Addo | 67 | 79 |
+Records: 3
+Generated on 2026-12-26
+Saved CSV: question4-abstraction/output/lab-scores.csv
+Saved Markdown: question4-abstraction/output/lab-scores.md
+Abstract ReportExporter rejected: Cannot instantiate abstract class ReportExporter
 ```
 
 ### Question 4 README answer
